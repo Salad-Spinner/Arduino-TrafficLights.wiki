@@ -1,3 +1,3 @@
 # Arduino Traffic Lights
 
-![alt](main/ArduinoTrafficLights.png)
+![alt](https://raw.githubusercontent.com/Salad-Spinner/Arduino-TrafficLights/refs/heads/main/Wiki/ArduinoTrafficLights.png)
