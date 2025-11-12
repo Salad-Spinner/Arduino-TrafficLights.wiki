@@ -1,3 +1,3 @@
 # Arduino Traffic Lights
 
-![alt](main/Wiki/ArduinoTrafficLights.png)
+![alt](main/ArduinoTrafficLights.png)
